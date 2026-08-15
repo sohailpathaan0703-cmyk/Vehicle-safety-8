@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vehicle Profile - Biradar Jitendar</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #f5f7fa;
+      background:
+        radial-gradient(circle at 20% 10%, #183452 0, transparent 35%),
+        linear-gradient(145deg, #061526, #0b2035 55%, #07182a);
+    }
+
+    .card {
+      width: 100%;
+      max-width: 660px;
+      padding: 42px;
+      border-radius: 34px;
+      background: rgba(31, 49, 67, 0.92);
+      border: 1px solid rgba(255,255,255,.16);
+      box-shadow: 0 25px 70px rgba(0,0,0,.35);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 28px;
+      background: #40536a;
+      color: #e7edf3;
+      letter-spacing: 1px;
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .car {
+      font-size: 58px;
+      margin-top: 38px;
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 43px;
+      line-height: 1.1;
+    }
+
+    .subtitle {
+      margin: 12px 0 34px;
+      color: #aebdca;
+      font-size: 22px;
+    }
+
+    .info {
+      background: rgba(12, 30, 48, .82);
+      border-radius: 24px;
+      padding: 8px 26px;
+    }
+
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      min-height: 72px;
+      border-bottom: 1px solid rgba(255,255,255,.12);
+    }
+
+    .row:last-child { border-bottom: 0; }
+
+    .label {
+      color: #9eb0bf;
+      font-size: 17px;
+      letter-spacing: .5px;
+    }
+
+    .value {
+      font-size: 19px;
+      font-weight: 700;
+      text-align: right;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      margin-top: 20px;
+      padding: 20px;
+      border: 0;
+      border-radius: 20px;
+      text-align: center;
+      text-decoration: none;
+      font-size: 21px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: transform .15s, opacity .15s;
+    }
+
+    .btn:active { transform: scale(.98); }
+
+    .contact {
+      color: #101820;
+      background: #ffffff;
+    }
+
+    .emergency {
+      color: #fff;
+      background: #d71920;
+      box-shadow: 0 8px 25px rgba(215,25,32,.28);
+    }
+
+    .buy {
+      color: #fff;
+      background: linear-gradient(135deg, #1769ff, #4d8dff);
+    }
+
+    .note {
+      text-align: center;
+      color: #8ea2b3;
+      font-size: 15px;
+      margin-top: 26px;
+    }
+
+    @media (max-width: 520px) {
+      .card { padding: 28px 18px; border-radius: 26px; }
+      h1 { font-size: 34px; }
+      .subtitle { font-size: 19px; }
+      .row { min-height: 65px; }
+      .label, .value { font-size: 15px; }
+      .info { padding: 6px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="badge">VEHICLE PROFILE</div>
+
+    <div class="car">🚙</div>
+    <h1>Biradar Jitendar</h1>
+    <div class="subtitle">Vehicle information</div>
+
+    <section class="info">
+      <div class="row">
+        <span class="label">OWNER</span>
+        <span class="value">Biradar Jitendar</span>
+      </div>
+      <div class="row">
+        <span class="label">VEHICLE</span>
+        <span class="value">Grand Vitara</span>
+      </div>
+      <div class="row">
+        <span class="label">CONTACT</span>
+        <span class="value">****-****-8744</span>
+      </div>
+    </section>
+
+    <a class="btn contact" href="tel:9000788744">📞 Contact Owner</a>
+    <a class="btn emergency" href="tel:9010019335">🚨 Emergency Contact <small style="display:block;margin-top:6px;font-size:14px;font-weight:600;">****-****-9335</small></a>
+    <a class="btn buy" href="https://sohailpathaan0703-cmyk.github.io/SAFE-RIDE-QR/" target="_blank" rel="noopener">
+      🛒 Buy Yours
+    </a>
+
+    <div class="note">Scanned vehicle information • Mobile friendly</div>
+  </main>
+</body>
+</html>
